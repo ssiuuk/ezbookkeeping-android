@@ -142,7 +142,7 @@ public class LoginActivity extends BaseActivity {
                     String language = Languages.current(LoginActivity.this);
                     oauth2Name = info.oauth2Name(language.isEmpty() ? Languages.matchTag(Languages.locale(LoginActivity.this)) : language);
                     oauth2Button.setText(getString(R.string.sign_in_with_provider, oauth2Name));
-                    oauth2Button.setVisibility(View.VISIBLE);
+                    oauth2Button.setVisibility(linkToken == null ? View.VISIBLE : View.GONE);
                 }
 
                 if (!internalAuth && linkToken == null) {
