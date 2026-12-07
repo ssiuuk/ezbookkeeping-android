@@ -217,6 +217,7 @@ public class LoginActivity extends BaseActivity {
             passwordStep.setVisibility(View.GONE);
             twoFactorStep.setVisibility(View.GONE);
             linkStep.setVisibility(View.VISIBLE);
+            oauth2Button.setVisibility(View.GONE);
             ((TextView) findViewById(R.id.link_title)).setText(R.string.link_account_title);
             ((TextView) findViewById(R.id.link_description)).setText(getString(R.string.link_account_description, signIn.providerName, userName));
             signInButton.setText(R.string.link_and_sign_in);
@@ -278,6 +279,7 @@ public class LoginActivity extends BaseActivity {
                     linkPasswordInput.setText(null);
                     linkPasscodeInput.setText(null);
                     linkStep.setVisibility(View.GONE);
+                    oauth2Button.setVisibility(View.VISIBLE);
                     passwordStep.setVisibility(internalAuth ? View.VISIBLE : View.GONE);
                     signInButton.setVisibility(internalAuth ? View.VISIBLE : View.GONE);
                     signInButton.setText(R.string.sign_in);
