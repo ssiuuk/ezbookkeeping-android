@@ -31,6 +31,13 @@
     <string name="verify">உறுதிப்படுத்து</string>
     <string name="sign_in_with_web">இணையப் பக்கத்தில் உள்நுழை</string>
     <string name="sign_in_with_web_description">ஒற்றை உள்நுழைவுக்கு அல்லது கணக்கை உருவாக்க இதைப் பயன்படுத்தவும்.</string>
+    <string name="sign_in_with_provider">%1$s மூலம் உள்நுழை</string>
+    <string name="link_account_title">உங்கள் கணக்கை இணைக்கவும்</string>
+    <string name="link_account_description">%1$s இந்தச் சேவையகத்தில் உள்ள %2$s கணக்குடன் பொருந்துகிறது. அவற்றை இணைக்க அந்தக் கணக்கின் கடவுச்சொல்லை ஒருமுறை உள்ளிடவும்.</string>
+    <string name="passcode_if_turned_on">இரு-காரணி குறியீடு (இயக்கப்பட்டிருந்தால்)</string>
+    <string name="link_and_sign_in">இணைத்து உள்நுழை</string>
+    <string name="oauth2_sign_in_not_started">இந்த உள்நுழைவு இங்கே தொடங்கப்படவில்லை அல்லது அதிக நேரம் எடுத்தது. மீண்டும் முயலவும்.</string>
+    <string name="oauth2_no_browser">உள்நுழைய எந்த இணைய உலாவியும் நிறுவப்படவில்லை.</string>
     <string name="sign_in_needed">உங்கள் உள்நுழைவு காலாவதியானது. மீண்டும் உள்நுழையவும்.</string>
     <string name="sign_out">வெளியேறு</string>
     <string name="sign_out_confirm">%1$s இலிருந்து வெளியேறவா?</string>

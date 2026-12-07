@@ -31,6 +31,13 @@
     <string name="verify">Xác minh</string>
     <string name="sign_in_with_web">Đăng nhập trên trang web</string>
     <string name="sign_in_with_web_description">Dùng cho đăng nhập một lần hoặc để tạo tài khoản.</string>
+    <string name="sign_in_with_provider">Đăng nhập bằng %1$s</string>
+    <string name="link_account_title">Liên kết tài khoản</string>
+    <string name="link_account_description">%1$s khớp với tài khoản %2$s trên máy chủ này. Nhập mật khẩu của tài khoản đó một lần để liên kết.</string>
+    <string name="passcode_if_turned_on">Mã xác thực hai lớp (nếu đã bật)</string>
+    <string name="link_and_sign_in">Liên kết và đăng nhập</string>
+    <string name="oauth2_sign_in_not_started">Lần đăng nhập này không bắt đầu ở đây hoặc mất quá nhiều thời gian. Vui lòng thử lại.</string>
+    <string name="oauth2_no_browser">Không có trình duyệt web nào để đăng nhập.</string>
     <string name="sign_in_needed">Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.</string>
     <string name="sign_out">Đăng xuất</string>
     <string name="sign_out_confirm">Đăng xuất khỏi %1$s?</string>

@@ -31,6 +31,13 @@
     <string name="verify">验证</string>
     <string name="sign_in_with_web">在网页上登录</string>
     <string name="sign_in_with_web_description">用于单点登录或创建账号。</string>
+    <string name="sign_in_with_provider">使用 %1$s 登录</string>
+    <string name="link_account_title">关联你的账户</string>
+    <string name="link_account_description">%1$s 与此服务器上的账户 %2$s 匹配。请输入一次该账户的密码以进行关联。</string>
+    <string name="passcode_if_turned_on">两步验证码（如已开启）</string>
+    <string name="link_and_sign_in">关联并登录</string>
+    <string name="oauth2_sign_in_not_started">此登录不是从这里开始的，或耗时过长。请重试。</string>
+    <string name="oauth2_no_browser">没有可用于登录的网页浏览器。</string>
     <string name="sign_in_needed">登录已过期，请重新登录。</string>
     <string name="sign_out">退出登录</string>
     <string name="sign_out_confirm">退出 %1$s 的登录？</string>

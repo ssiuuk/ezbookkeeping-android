@@ -31,6 +31,13 @@
     <string name="verify">Zweryfikuj</string>
     <string name="sign_in_with_web">Zaloguj się na stronie internetowej</string>
     <string name="sign_in_with_web_description">Użyj do logowania jednokrotnego lub aby utworzyć konto.</string>
+    <string name="sign_in_with_provider">Zaloguj się przez %1$s</string>
+    <string name="link_account_title">Połącz konto</string>
+    <string name="link_account_description">%1$s pasuje do konta %2$s na tym serwerze. Wpisz raz hasło tego konta, aby je połączyć.</string>
+    <string name="passcode_if_turned_on">Kod dwuskładnikowy (jeśli włączony)</string>
+    <string name="link_and_sign_in">Połącz i zaloguj</string>
+    <string name="oauth2_sign_in_not_started">To logowanie nie zostało rozpoczęte tutaj lub trwało zbyt długo. Spróbuj ponownie.</string>
+    <string name="oauth2_no_browser">Brak zainstalowanej przeglądarki do logowania.</string>
     <string name="sign_in_needed">Sesja wygasła. Zaloguj się ponownie.</string>
     <string name="sign_out">Wyloguj</string>
     <string name="sign_out_confirm">Wylogować się z %1$s?</string>

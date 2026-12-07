@@ -45,6 +45,23 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
+        <!-- the server sends an OAuth 2.0 / OIDC sign-in back here; see OAuth2SignIn -->
+        <activity
+            android:name=".OAuth2CallbackActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:host="oauth2_callback"
+                    android:scheme="ezbookkeeping" />
+            </intent-filter>
+        </activity>
+
         <activity
             android:name=".TransactionEditActivity"
             android:exported="false"

@@ -31,6 +31,13 @@
     <string name="verify">Verifică</string>
     <string name="sign_in_with_web">Conectează-te pe pagina web</string>
     <string name="sign_in_with_web_description">Folosește această opțiune pentru autentificare unică sau pentru a crea un cont.</string>
+    <string name="sign_in_with_provider">Conectează-te cu %1$s</string>
+    <string name="link_account_title">Asociază-ți contul</string>
+    <string name="link_account_description">%1$s corespunde contului %2$s de pe acest server. Introdu o dată parola acelui cont pentru a le asocia.</string>
+    <string name="passcode_if_turned_on">Cod în doi pași (dacă este activat)</string>
+    <string name="link_and_sign_in">Asociază și conectează-te</string>
+    <string name="oauth2_sign_in_not_started">Această conectare nu a început aici sau a durat prea mult. Încearcă din nou.</string>
+    <string name="oauth2_no_browser">Nu este instalat niciun browser pentru conectare.</string>
     <string name="sign_in_needed">Sesiunea a expirat. Conectează-te din nou.</string>
     <string name="sign_out">Deconectare</string>
     <string name="sign_out_confirm">Te deconectezi de la %1$s?</string>

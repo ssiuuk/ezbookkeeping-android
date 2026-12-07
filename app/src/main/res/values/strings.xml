@@ -35,6 +35,13 @@
     <string name="verify">Verify</string>
     <string name="sign_in_with_web">Sign in on the web page</string>
     <string name="sign_in_with_web_description">Use this for single sign-on or to create an account.</string>
+    <string name="sign_in_with_provider">Sign in with %1$s</string>
+    <string name="link_account_title">Link your account</string>
+    <string name="link_account_description">%1$s matches the account %2$s on this server. Enter that account\'s password once to link them.</string>
+    <string name="passcode_if_turned_on">Two-factor code (if turned on)</string>
+    <string name="link_and_sign_in">Link and sign in</string>
+    <string name="oauth2_sign_in_not_started">This sign-in wasn\'t started here or took too long. Please try again.</string>
+    <string name="oauth2_no_browser">No web browser is installed to sign in with.</string>
     <string name="sign_in_needed">Your sign-in expired. Please sign in again.</string>
     <string name="sign_out">Sign out</string>
     <string name="sign_out_confirm">Sign out of %1$s?</string>

@@ -31,6 +31,13 @@
     <string name="verify">ದೃಢೀಕರಿಸಿ</string>
     <string name="sign_in_with_web">ವೆಬ್ ಪುಟದಲ್ಲಿ ಲಾಗ್ ಇನ್ ಮಾಡಿ</string>
     <string name="sign_in_with_web_description">ಏಕ ಸೈನ್-ಆನ್‌ಗಾಗಿ ಅಥವಾ ಖಾತೆ ರಚಿಸಲು ಇದನ್ನು ಬಳಸಿ.</string>
+    <string name="sign_in_with_provider">%1$s ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="link_account_title">ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಜೋಡಿಸಿ</string>
+    <string name="link_account_description">%1$s ಈ ಸರ್ವರ್‌ನ %2$s ಖಾತೆಗೆ ಹೊಂದುತ್ತದೆ. ಅವುಗಳನ್ನು ಜೋಡಿಸಲು ಆ ಖಾತೆಯ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಒಮ್ಮೆ ನಮೂದಿಸಿ.</string>
+    <string name="passcode_if_turned_on">ಎರಡು ಹಂತದ ಕೋಡ್ (ಆನ್ ಆಗಿದ್ದರೆ)</string>
+    <string name="link_and_sign_in">ಜೋಡಿಸಿ ಮತ್ತು ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="oauth2_sign_in_not_started">ಈ ಸೈನ್ ಇನ್ ಇಲ್ಲಿ ಪ್ರಾರಂಭವಾಗಿಲ್ಲ ಅಥವಾ ತುಂಬಾ ಸಮಯ ತೆಗೆದುಕೊಂಡಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="oauth2_no_browser">ಸೈನ್ ಇನ್ ಮಾಡಲು ಯಾವುದೇ ವೆಬ್ ಬ್ರೌಸರ್ ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ.</string>
     <string name="sign_in_needed">ನಿಮ್ಮ ಲಾಗ್ ಇನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಲಾಗ್ ಇನ್ ಮಾಡಿ.</string>
     <string name="sign_out">ಲಾಗ್ ಔಟ್</string>
     <string name="sign_out_confirm">%1$s ನಿಂದ ಲಾಗ್ ಔಟ್ ಆಗಬೇಕೆ?</string>

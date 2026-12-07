@@ -31,6 +31,13 @@
     <string name="verify">Επαλήθευση</string>
     <string name="sign_in_with_web">Σύνδεση στην ιστοσελίδα</string>
     <string name="sign_in_with_web_description">Για ενιαία σύνδεση (SSO) ή για δημιουργία λογαριασμού.</string>
+    <string name="sign_in_with_provider">Σύνδεση με %1$s</string>
+    <string name="link_account_title">Σύνδεση του λογαριασμού σας</string>
+    <string name="link_account_description">Το %1$s αντιστοιχεί στον λογαριασμό %2$s σε αυτόν τον διακομιστή. Εισαγάγετε μία φορά τον κωδικό πρόσβασης αυτού του λογαριασμού για να τους συνδέσετε.</string>
+    <string name="passcode_if_turned_on">Κωδικός δύο παραγόντων (αν είναι ενεργός)</string>
+    <string name="link_and_sign_in">Σύνδεση λογαριασμού και είσοδος</string>
+    <string name="oauth2_sign_in_not_started">Αυτή η σύνδεση δεν ξεκίνησε εδώ ή άργησε πολύ. Δοκιμάστε ξανά.</string>
+    <string name="oauth2_no_browser">Δεν υπάρχει εγκατεστημένο πρόγραμμα περιήγησης για τη σύνδεση.</string>
     <string name="sign_in_needed">Η σύνδεσή σας έληξε. Συνδεθείτε ξανά.</string>
     <string name="sign_out">Αποσύνδεση</string>
     <string name="sign_out_confirm">Αποσύνδεση από τον %1$s;</string>

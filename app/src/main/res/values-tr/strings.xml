@@ -31,6 +31,13 @@
     <string name="verify">Doğrula</string>
     <string name="sign_in_with_web">Web sayfasında giriş yap</string>
     <string name="sign_in_with_web_description">Tek oturum açma için ya da hesap oluşturmak için kullanın.</string>
+    <string name="sign_in_with_provider">%1$s ile giriş yap</string>
+    <string name="link_account_title">Hesabınızı bağlayın</string>
+    <string name="link_account_description">%1$s bu sunucudaki %2$s hesabıyla eşleşiyor. Bağlamak için o hesabın parolasını bir kez girin.</string>
+    <string name="passcode_if_turned_on">İki adımlı kod (açıksa)</string>
+    <string name="link_and_sign_in">Bağla ve giriş yap</string>
+    <string name="oauth2_sign_in_not_started">Bu giriş burada başlatılmadı veya çok uzun sürdü. Lütfen tekrar deneyin.</string>
+    <string name="oauth2_no_browser">Giriş için yüklü bir web tarayıcısı yok.</string>
     <string name="sign_in_needed">Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın.</string>
     <string name="sign_out">Çıkış Yap</string>
     <string name="sign_out_confirm">%1$s oturumu kapatılsın mı?</string>

@@ -31,6 +31,13 @@
     <string name="verify">Verifizieren</string>
     <string name="sign_in_with_web">Auf der Webseite anmelden</string>
     <string name="sign_in_with_web_description">Für Single Sign-On oder zum Erstellen eines Kontos.</string>
+    <string name="sign_in_with_provider">Mit %1$s anmelden</string>
+    <string name="link_account_title">Konto verknüpfen</string>
+    <string name="link_account_description">%1$s passt zum Konto %2$s auf diesem Server. Gib einmal das Passwort dieses Kontos ein, um beide zu verknüpfen.</string>
+    <string name="passcode_if_turned_on">Zwei-Faktor-Code (falls aktiviert)</string>
+    <string name="link_and_sign_in">Verknüpfen und anmelden</string>
+    <string name="oauth2_sign_in_not_started">Diese Anmeldung wurde nicht hier gestartet oder hat zu lange gedauert. Bitte versuche es erneut.</string>
+    <string name="oauth2_no_browser">Es ist kein Webbrowser für die Anmeldung installiert.</string>
     <string name="sign_in_needed">Deine Anmeldung ist abgelaufen. Bitte melde dich erneut an.</string>
     <string name="sign_out">Abmelden</string>
     <string name="sign_out_confirm">Von %1$s abmelden?</string>
