@@ -31,6 +31,13 @@
     <string name="verify">ยืนยัน</string>
     <string name="sign_in_with_web">เข้าสู่ระบบบนหน้าเว็บ</string>
     <string name="sign_in_with_web_description">ใช้สำหรับการลงชื่อเข้าใช้ครั้งเดียว (SSO) หรือเพื่อสร้างบัญชี</string>
+    <string name="sign_in_with_provider">ลงชื่อเข้าใช้ด้วย %1$s</string>
+    <string name="link_account_title">เชื่อมโยงบัญชีของคุณ</string>
+    <string name="link_account_description">%1$s ตรงกับบัญชี %2$s บนเซิร์ฟเวอร์นี้ ป้อนรหัสผ่านของบัญชีนั้นหนึ่งครั้งเพื่อเชื่อมโยง</string>
+    <string name="passcode_if_turned_on">รหัสยืนยันสองขั้นตอน (หากเปิดใช้)</string>
+    <string name="link_and_sign_in">เชื่อมโยงและลงชื่อเข้าใช้</string>
+    <string name="oauth2_sign_in_not_started">การลงชื่อเข้าใช้นี้ไม่ได้เริ่มที่นี่หรือใช้เวลานานเกินไป โปรดลองอีกครั้ง</string>
+    <string name="oauth2_no_browser">ไม่มีเว็บเบราว์เซอร์สำหรับลงชื่อเข้าใช้</string>
     <string name="sign_in_needed">การเข้าสู่ระบบหมดอายุแล้ว โปรดเข้าสู่ระบบอีกครั้ง</string>
     <string name="sign_out">ออกจากระบบ</string>
     <string name="sign_out_confirm">ออกจากระบบ %1$s ไหม</string>

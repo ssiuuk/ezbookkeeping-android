@@ -31,6 +31,13 @@
     <string name="verify">Verifica</string>
     <string name="sign_in_with_web">Accedi dalla pagina web</string>
     <string name="sign_in_with_web_description">Usalo per il single sign-on o per creare un account.</string>
+    <string name="sign_in_with_provider">Accedi con %1$s</string>
+    <string name="link_account_title">Collega il tuo account</string>
+    <string name="link_account_description">%1$s corrisponde all\'account %2$s su questo server. Inserisci una volta la password di quell\'account per collegarli.</string>
+    <string name="passcode_if_turned_on">Codice a due fattori (se attivo)</string>
+    <string name="link_and_sign_in">Collega e accedi</string>
+    <string name="oauth2_sign_in_not_started">Questo accesso non è stato avviato qui o ha richiesto troppo tempo. Riprova.</string>
+    <string name="oauth2_no_browser">Nessun browser installato per accedere.</string>
     <string name="sign_in_needed">L’accesso è scaduto. Accedi di nuovo.</string>
     <string name="sign_out">Esci</string>
     <string name="sign_out_confirm">Uscire da %1$s?</string>

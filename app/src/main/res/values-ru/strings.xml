@@ -31,6 +31,13 @@
     <string name="verify">Проверить</string>
     <string name="sign_in_with_web">Войти на веб-странице</string>
     <string name="sign_in_with_web_description">Для единого входа или чтобы создать аккаунт.</string>
+    <string name="sign_in_with_provider">Войти через %1$s</string>
+    <string name="link_account_title">Привязка аккаунта</string>
+    <string name="link_account_description">%1$s соответствует аккаунту %2$s на этом сервере. Один раз введите пароль этого аккаунта, чтобы связать их.</string>
+    <string name="passcode_if_turned_on">Код двухфакторной аутентификации (если включена)</string>
+    <string name="link_and_sign_in">Привязать и войти</string>
+    <string name="oauth2_sign_in_not_started">Этот вход начат не здесь или занял слишком много времени. Попробуйте ещё раз.</string>
+    <string name="oauth2_no_browser">Не установлен браузер для входа.</string>
     <string name="sign_in_needed">Срок действия входа истёк. Войдите снова.</string>
     <string name="sign_out">Выйти</string>
     <string name="sign_out_confirm">Выйти из %1$s?</string>

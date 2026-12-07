@@ -31,6 +31,13 @@
     <string name="verify">Preveri</string>
     <string name="sign_in_with_web">Prijava na spletni strani</string>
     <string name="sign_in_with_web_description">Za enotno prijavo ali za ustvarjanje računa.</string>
+    <string name="sign_in_with_provider">Prijava s %1$s</string>
+    <string name="link_account_title">Povežite račun</string>
+    <string name="link_account_description">%1$s se ujema z računom %2$s na tem strežniku. Enkrat vnesite geslo tega računa, da ju povežete.</string>
+    <string name="passcode_if_turned_on">Dvostopenjska koda (če je vklopljena)</string>
+    <string name="link_and_sign_in">Poveži in se prijavi</string>
+    <string name="oauth2_sign_in_not_started">Ta prijava se ni začela tukaj ali je trajala predolgo. Poskusite znova.</string>
+    <string name="oauth2_no_browser">Za prijavo ni nameščen noben spletni brskalnik.</string>
     <string name="sign_in_needed">Prijava je potekla. Prijavite se znova.</string>
     <string name="sign_out">Odjava</string>
     <string name="sign_out_confirm">Se želite odjaviti iz %1$s?</string>

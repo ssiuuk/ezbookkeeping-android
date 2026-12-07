@@ -436,6 +436,34 @@ public final class Api {
         public boolean oauth2;
         public boolean register;
         public boolean pictures = true;
+        /** oidc, nextcloud, gitea or github */
+        public String oauth2Provider = "";
+        /** The name the server gives its OIDC provider (such as Pocket ID), by language tag and "default". */
+        public final Map<String, String> oauth2DisplayNames = new LinkedHashMap<>();
+
+        /** The provider's name for the "Sign in with ..." button, in the given language where the server has one. */
+        public String oauth2Name(String languageTag) {
+            String name = oauth2DisplayNames.get(languageTag);
+
+            if (name == null || name.isEmpty()) {
+                name = oauth2DisplayNames.get("default");
+            }
+
+            if (name != null && !name.isEmpty()) {
+                return name;
+            }
+
+            switch (oauth2Provider) {
+                case "nextcloud":
+                    return "Nextcloud";
+                case "gitea":
+                    return "Gitea";
+                case "github":
+                    return "GitHub";
+                default:
+                    return "OpenID Connect";
+            }
+        }
     }
 
     /** Checks that an address is an ezBookkeeping server before it is saved. */
@@ -461,6 +489,8 @@ public final class Api {
                 info.oauth2 = readFlag(text, "o", false);
                 info.register = readFlag(text, "r", false);
                 info.pictures = readFlag(text, "p", true);
+                info.oauth2Provider = readString(text, "op", "");
+                readStrings(text, "ocn", info.oauth2DisplayNames);
                 MAIN.post(() -> callback.onSuccess(info));
             } catch (IOException ex) {
                 String message = ex.getMessage();
@@ -472,6 +502,64 @@ public final class Api {
                 }
             }
         });
+    }
+
+    private static final String QUOTED = "'((?:[^'\\\\]|\\\\.)*)'";
+
+    static String readString(String script, String key, String fallback) {
+        java.util.regex.Matcher matcher = java.util.regex.Pattern.compile("\\[\\s*'" + key + "'\\s*\\]\\s*=\\s*" + QUOTED).matcher(script);
+        return matcher.find() ? unescape(matcher.group(1)) : fallback;
+    }
+
+    /** Reads a setting the server writes as {'default':'...', 'zh-Hans':'...'}. */
+    static void readStrings(String script, String key, Map<String, String> into) {
+        java.util.regex.Matcher block = java.util.regex.Pattern.compile("\\[\\s*'" + key + "'\\s*\\]\\s*=\\s*\\{((?:[^'}]|" + QUOTED + ")*)\\}").matcher(script);
+
+        if (!block.find()) {
+            return;
+        }
+
+        java.util.regex.Matcher pair = java.util.regex.Pattern.compile(QUOTED + "\\s*:\\s*" + QUOTED).matcher(block.group(1));
+
+        while (pair.find()) {
+            into.put(unescape(pair.group(1)), unescape(pair.group(2)));
+        }
+    }
+
+    private static String unescape(String value) {
+        StringBuilder builder = new StringBuilder(value.length());
+
+        for (int i = 0; i < value.length(); i++) {
+            char ch = value.charAt(i);
+
+            if (ch == '\\' && i + 1 < value.length()) {
+                char next = value.charAt(++i);
+
+                switch (next) {
+                    case 'n':
+                        builder.append('\n');
+                        break;
+                    case 'r':
+                        builder.append('\r');
+                        break;
+                    case 't':
+                        builder.append('\t');
+                        break;
+                    case 'f':
+                        builder.append('\f');
+                        break;
+                    case 'b':
+                        builder.append('\b');
+                        break;
+                    default:
+                        builder.append(next);
+                }
+            } else {
+                builder.append(ch);
+            }
+        }
+
+        return builder.toString();
     }
 
     private static boolean readFlag(String script, String key, boolean fallback) {

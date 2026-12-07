@@ -78,7 +78,7 @@ public final class Languages {
     }
 
     /** The closest tag of the list for a locale, such as zh-Hant for zh-TW. */
-    static String matchTag(Locale locale) {
+    public static String matchTag(Locale locale) {
         String language = locale.getLanguage();
 
         if ("zh".equals(language)) {

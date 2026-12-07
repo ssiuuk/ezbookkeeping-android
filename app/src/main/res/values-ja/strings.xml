@@ -31,6 +31,13 @@
     <string name="verify">確認</string>
     <string name="sign_in_with_web">ウェブページでログイン</string>
     <string name="sign_in_with_web_description">シングルサインオンやアカウント作成に使います。</string>
+    <string name="sign_in_with_provider">%1$s でサインイン</string>
+    <string name="link_account_title">アカウントを連携</string>
+    <string name="link_account_description">%1$s はこのサーバーのアカウント %2$s と一致します。連携するには、そのアカウントのパスワードを一度入力してください。</string>
+    <string name="passcode_if_turned_on">2 段階認証コード (有効な場合)</string>
+    <string name="link_and_sign_in">連携してサインイン</string>
+    <string name="oauth2_sign_in_not_started">このサインインはここで開始されていないか、時間がかかりすぎました。もう一度お試しください。</string>
+    <string name="oauth2_no_browser">サインインに使えるウェブブラウザがインストールされていません。</string>
     <string name="sign_in_needed">ログインの有効期限が切れました。もう一度ログインしてください。</string>
     <string name="sign_out">ログアウト</string>
     <string name="sign_out_confirm">%1$s からログアウトしますか？</string>

@@ -31,6 +31,13 @@
     <string name="verify">Verificar</string>
     <string name="sign_in_with_web">Iniciar sesión en la página web</string>
     <string name="sign_in_with_web_description">Úsalo para el inicio de sesión único o para crear una cuenta.</string>
+    <string name="sign_in_with_provider">Iniciar sesión con %1$s</string>
+    <string name="link_account_title">Vincular tu cuenta</string>
+    <string name="link_account_description">%1$s coincide con la cuenta %2$s de este servidor. Introduce una vez la contraseña de esa cuenta para vincularlas.</string>
+    <string name="passcode_if_turned_on">Código de dos factores (si está activado)</string>
+    <string name="link_and_sign_in">Vincular e iniciar sesión</string>
+    <string name="oauth2_sign_in_not_started">Este inicio de sesión no se empezó aquí o tardó demasiado. Inténtalo de nuevo.</string>
+    <string name="oauth2_no_browser">No hay ningún navegador instalado para iniciar sesión.</string>
     <string name="sign_in_needed">Tu sesión ha caducado. Vuelve a iniciar sesión.</string>
     <string name="sign_out">Cerrar sesión</string>
     <string name="sign_out_confirm">¿Cerrar sesión en %1$s?</string>

@@ -31,6 +31,13 @@
     <string name="verify">Verifiëren</string>
     <string name="sign_in_with_web">Inloggen via de webpagina</string>
     <string name="sign_in_with_web_description">Gebruik dit voor single sign-on of om een account aan te maken.</string>
+    <string name="sign_in_with_provider">Inloggen met %1$s</string>
+    <string name="link_account_title">Je account koppelen</string>
+    <string name="link_account_description">%1$s hoort bij het account %2$s op deze server. Voer eenmalig het wachtwoord van dat account in om ze te koppelen.</string>
+    <string name="passcode_if_turned_on">Tweestapscode (indien ingeschakeld)</string>
+    <string name="link_and_sign_in">Koppelen en inloggen</string>
+    <string name="oauth2_sign_in_not_started">Deze aanmelding is hier niet gestart of duurde te lang. Probeer het opnieuw.</string>
+    <string name="oauth2_no_browser">Er is geen webbrowser geïnstalleerd om mee in te loggen.</string>
     <string name="sign_in_needed">Je login is verlopen. Log opnieuw in.</string>
     <string name="sign_out">Uitloggen</string>
     <string name="sign_out_confirm">Uitloggen bij %1$s?</string>

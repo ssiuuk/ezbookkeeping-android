@@ -18,6 +18,7 @@ import androidx.test.uiautomator.Until;
 
 import com.ssiuuk.ezbookkeeping.data.PaymentNotification;
 import com.ssiuuk.ezbookkeeping.data.PendingPayments;
+import com.ssiuuk.ezbookkeeping.data.ServerStore;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -68,7 +69,28 @@ public class ScreenshotTest {
             }
 
             find(By.res(packageName, "login_name"));
+            // the test server signs in through a stand-in OpenID Connect provider named Pocket ID
+            find(By.res(packageName, "oauth2_sign_in_button").text("Sign in with Pocket ID"));
             shot("02-sign-in");
+
+            // its user has the same email as the demo account, so the first time the account's password links them
+            tap(By.res(packageName, "oauth2_sign_in_button"));
+            waitThroughBrowser(By.res(packageName, "link_password"));
+            find(By.res(packageName, "link_description").textContains("Pocket ID matches the account demo"));
+            hideKeyboard();
+            settle();
+            shot("02a-link-pocket-id");
+            type(By.res(packageName, "link_password"), "demo123456");
+            hideKeyboard();
+            tapBelowKeyboard(By.res(packageName, "sign_in_button"));
+            find(By.res(packageName, "bottom_nav"));
+
+            // after that, the provider alone signs in
+            signOutForTest(context);
+            find(By.res(packageName, "oauth2_sign_in_button")).click();
+            waitThroughBrowser(By.res(packageName, "bottom_nav"));
+            signOutForTest(context);
+            find(By.res(packageName, "login_name"));
             type(By.res(packageName, "login_name"), "demo");
             type(By.res(packageName, "password"), "demo123456");
             hideKeyboard();
@@ -324,6 +346,51 @@ public class ScreenshotTest {
             device.executeShellCommand("cp " + new File(context.getExternalCacheDir(), "hierarchy.xml").getAbsolutePath() + " " + SCREENS + "/99-hierarchy.xml");
             throw error;
         }
+    }
+
+    /** Forgets the sign-in and opens the sign-in screen again, as signing out does. */
+    private void signOutForTest(Context context) {
+        ServerStore store = ServerStore.get(context);
+        store.signOut(store.getActiveServer());
+        Intent intent = context.getPackageManager().getLaunchIntentForPackage(packageName);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        context.startActivity(intent);
+        find(By.res(packageName, "oauth2_sign_in_button"));
+    }
+
+    /**
+     * Waits for the app to come back from the provider's page in the browser tab, passing the browser's
+     * first-run screens and its "open in the app?" question on the way.
+     */
+    private UiObject2 waitThroughBrowser(BySelector selector) {
+        Pattern browserButtons = Pattern.compile("Accept & continue|Use without an account|No thanks|No, thanks|Continue|Open|Open app|Allow|Got it", Pattern.CASE_INSENSITIVE);
+        long deadline = System.currentTimeMillis() + 90000;
+
+        while (System.currentTimeMillis() < deadline) {
+            UiObject2 found = device.wait(Until.findObject(selector), 3000);
+
+            if (found != null) {
+                return found;
+            }
+
+            if (!packageName.equals(device.getCurrentPackageName())) {
+                UiObject2 button = device.findObject(By.text(browserButtons).clickable(true));
+
+                if (button == null) {
+                    button = device.findObject(By.text(browserButtons));
+                }
+
+                if (button != null) {
+                    try {
+                        button.click();
+                    } catch (StaleObjectException e) {
+                        // the page moved on by itself
+                    }
+                }
+            }
+        }
+
+        return find(selector);
     }
 
     /** Turns Wi-Fi and mobile data off or on, as when the phone loses its connection. */

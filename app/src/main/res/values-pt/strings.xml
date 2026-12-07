@@ -31,6 +31,13 @@
     <string name="verify">Verificar</string>
     <string name="sign_in_with_web">Entrar pela página web</string>
     <string name="sign_in_with_web_description">Use para login único (SSO) ou para criar uma conta.</string>
+    <string name="sign_in_with_provider">Entrar com %1$s</string>
+    <string name="link_account_title">Vincular sua conta</string>
+    <string name="link_account_description">%1$s corresponde à conta %2$s neste servidor. Digite uma vez a senha dessa conta para vinculá-las.</string>
+    <string name="passcode_if_turned_on">Código de dois fatores (se ativado)</string>
+    <string name="link_and_sign_in">Vincular e entrar</string>
+    <string name="oauth2_sign_in_not_started">Este login não foi iniciado aqui ou demorou demais. Tente novamente.</string>
+    <string name="oauth2_no_browser">Nenhum navegador instalado para entrar.</string>
     <string name="sign_in_needed">Seu login expirou. Entre novamente.</string>
     <string name="sign_out">Sair</string>
     <string name="sign_out_confirm">Sair de %1$s?</string>

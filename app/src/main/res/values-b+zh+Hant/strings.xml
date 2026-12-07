@@ -31,6 +31,13 @@
     <string name="verify">驗證</string>
     <string name="sign_in_with_web">在網頁上登入</string>
     <string name="sign_in_with_web_description">用於單一登入或建立帳號。</string>
+    <string name="sign_in_with_provider">使用 %1$s 登入</string>
+    <string name="link_account_title">連結你的帳戶</string>
+    <string name="link_account_description">%1$s 與此伺服器上的帳戶 %2$s 相符。請輸入一次該帳戶的密碼以進行連結。</string>
+    <string name="passcode_if_turned_on">兩步驟驗證碼（如已開啟）</string>
+    <string name="link_and_sign_in">連結並登入</string>
+    <string name="oauth2_sign_in_not_started">此登入不是從這裡開始的，或耗時過長。請再試一次。</string>
+    <string name="oauth2_no_browser">沒有可用於登入的網頁瀏覽器。</string>
     <string name="sign_in_needed">登入已過期，請重新登入。</string>
     <string name="sign_out">登出</string>
     <string name="sign_out_confirm">要登出 %1$s 嗎？</string>

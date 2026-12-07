@@ -31,6 +31,13 @@
     <string name="verify">확인</string>
     <string name="sign_in_with_web">웹 페이지에서 로그인</string>
     <string name="sign_in_with_web_description">싱글 사인온을 사용하거나 계정을 만들 때 사용하세요.</string>
+    <string name="sign_in_with_provider">%1$s(으)로 로그인</string>
+    <string name="link_account_title">계정 연결</string>
+    <string name="link_account_description">%1$s이(가) 이 서버의 %2$s 계정과 일치합니다. 연결하려면 그 계정의 비밀번호를 한 번 입력하세요.</string>
+    <string name="passcode_if_turned_on">2단계 인증 코드 (사용하는 경우)</string>
+    <string name="link_and_sign_in">연결하고 로그인</string>
+    <string name="oauth2_sign_in_not_started">이 로그인은 여기서 시작되지 않았거나 너무 오래 걸렸습니다. 다시 시도하세요.</string>
+    <string name="oauth2_no_browser">로그인에 사용할 웹 브라우저가 설치되어 있지 않습니다.</string>
     <string name="sign_in_needed">로그인이 만료되었습니다. 다시 로그인하세요.</string>
     <string name="sign_out">로그 아웃</string>
     <string name="sign_out_confirm">%1$s에서 로그아웃할까요?</string>

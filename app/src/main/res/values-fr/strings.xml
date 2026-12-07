@@ -31,6 +31,13 @@
     <string name="verify">Vérifier</string>
     <string name="sign_in_with_web">Se connecter sur la page web</string>
     <string name="sign_in_with_web_description">Pour l’authentification unique ou pour créer un compte.</string>
+    <string name="sign_in_with_provider">Se connecter avec %1$s</string>
+    <string name="link_account_title">Associer votre compte</string>
+    <string name="link_account_description">%1$s correspond au compte %2$s sur ce serveur. Saisissez une fois le mot de passe de ce compte pour les associer.</string>
+    <string name="passcode_if_turned_on">Code à deux facteurs (si activé)</string>
+    <string name="link_and_sign_in">Associer et se connecter</string>
+    <string name="oauth2_sign_in_not_started">Cette connexion n\'a pas été lancée ici ou a pris trop de temps. Veuillez réessayer.</string>
+    <string name="oauth2_no_browser">Aucun navigateur n\'est installé pour se connecter.</string>
     <string name="sign_in_needed">Votre session a expiré. Veuillez vous reconnecter.</string>
     <string name="sign_out">Se déconnecter</string>
     <string name="sign_out_confirm">Se déconnecter de %1$s ?</string>

@@ -31,6 +31,13 @@
     <string name="verify">Перевірити</string>
     <string name="sign_in_with_web">Увійти на вебсторінці</string>
     <string name="sign_in_with_web_description">Для єдиного входу або щоб створити обліковий запис.</string>
+    <string name="sign_in_with_provider">Увійти через %1$s</string>
+    <string name="link_account_title">Прив’язка облікового запису</string>
+    <string name="link_account_description">%1$s відповідає обліковому запису %2$s на цьому сервері. Один раз введіть пароль цього облікового запису, щоб їх пов’язати.</string>
+    <string name="passcode_if_turned_on">Код двофакторної автентифікації (якщо ввімкнено)</string>
+    <string name="link_and_sign_in">Прив’язати й увійти</string>
+    <string name="oauth2_sign_in_not_started">Цей вхід розпочато не тут або він тривав надто довго. Спробуйте ще раз.</string>
+    <string name="oauth2_no_browser">Не встановлено браузер для входу.</string>
     <string name="sign_in_needed">Термін дії входу минув. Увійдіть знову.</string>
     <string name="sign_out">Вийти</string>
     <string name="sign_out_confirm">Вийти з %1$s?</string>
